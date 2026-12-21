@@ -10,9 +10,14 @@ A global, evidence-led footwear comfort information project. The site explains s
 The website uses a restrained black-and-white luxury editorial design, with graphite typography and clean white space. This is the Prada-inspired visual direction requested by the founder. Scholl yellow, blue and cyan remain visible in authentic product photography rather than being used as competing site-wide brand colours.
 
 ## Product photography
-- The homepage product card, detailed review and foam-padding usage guide currently reuse one image URL from Scholl UK's public product page. This is a temporary reference, not a confirmed commercial image licence. Replace with founder-owned photographs or obtain written permission before relying on manufacturer imagery.
+- Four founder-supplied product photographs are stored locally in `assets/` and used in the homepage product gallery, product review and foam-padding usage guide.
+- `assets/1797877374618.jpg`: product packaging, front.
+- `assets/1797877372915.jpg`: foam sheet and peel-away backing close-up.
+- `assets/1797877370900.jpg`: shoe heel interior / application context.
+- `assets/1797877369213.jpg`: packaging back and printed instructions.
 - `assets/new-shoes-relief.jpg` is the 1200 × 630 social-sharing feature image used by Open Graph and Twitter metadata.
-- Product images are not Amazon Product Advertising Content. The live Scholl image is loaded from the manufacturer's public product page; confirm permission/terms before expanding commercial reuse.
+- `assets/facebook-promotion.png` is the separate Facebook promotional creative.
+- Product photographs are served from this repository rather than hotlinked from the manufacturer. Packaging text and instructions must be checked against the genuine pack; decorative or AI-generated marketing images are not authoritative product packaging.
 
 ## Primary product recommendation
 Dr. Scholl's Pressure Point Foam Padding, Amazon UK ASIN B0GWWH4J8G.
