@@ -64,3 +64,18 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #11
  .product-aside{border:1px solid #dededb}
  .site-header nav{background:#fff}
 }
+
+
+/* Final monochrome pass: keep product colour inside authentic product artwork only. */
+.eyebrow{color:#777}
+.glow{background:#fff;opacity:.08}
+.product-placeholder{background:linear-gradient(145deg,#111,#343434);color:#fff}
+.foam-sheet{background:#e8e5dc;box-shadow:8px 12px 0 #aaa69c}
+.product-placeholder small{color:#d0d0d0}
+.article-shell a,.legal-shell a{color:#222;text-decoration-thickness:1px;text-underline-offset:3px}
+.article-shell a:hover,.legal-shell a:hover{color:#666}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .button,.guide-card{transition:none}
+ .button:hover,.guide-card:hover{transform:none}
+}
