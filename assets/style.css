@@ -81,7 +81,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #11
 }
 
 
-/* Real product photography: the image is the founder's own photograph of the purchased pack. */
+/* Product image currently hotlinked from Scholl UK's public product page; replace with founder-owned photography once supplied. */
 .product-photo-wrap,.review-product-figure{margin:0;background:#fff;border:1px solid #dededb;padding:18px;text-align:center}
 .product-photo{display:block;width:100%;height:auto;max-height:560px;object-fit:contain;object-position:center;background:#f7f7f5}
 .product-photo-caption{font-size:.76rem;line-height:1.45;color:#666;margin:12px auto 0;max-width:34rem}
