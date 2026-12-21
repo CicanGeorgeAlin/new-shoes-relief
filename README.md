@@ -7,12 +7,13 @@ A global, evidence-led footwear comfort information project. The site explains s
 - Intended GitHub Pages URL: https://cicangeorgealin.github.io/new-shoes-relief/
 
 ## Visual identity
-The website uses a product-inspired Scholl palette consistently across the homepage, guides, footer, controls and favicon:
-- Scholl yellow: `#FFD400` (primary highlight and calls to action)
-- Scholl royal blue: `#064B9B` (primary brand colour)
-- Cyan: `#00A9D6` (supporting accent)
-- Deep navy: `#061D48` (dark backgrounds)
-- White: `#FFFFFF` (clean content surfaces)
+The website uses a restrained black-and-white luxury editorial design, with graphite typography and clean white space. This is the Prada-inspired visual direction requested by the founder. Scholl yellow, blue and cyan remain visible in authentic product photography rather than being used as competing site-wide brand colours.
+
+## Product photography
+- `assets/scholl-pressure-point-foam-padding.webp` is a compressed photograph of the actual product pack supplied by the founder.
+- The image appears on the homepage product section, the detailed product review and the foam-padding usage guide.
+- `assets/new-shoes-relief.jpg` is the 1200 × 630 social-sharing feature image used by Open Graph and Twitter metadata.
+- Product photographs are founder-owned images, not Amazon Product Advertising Content.
 
 ## Primary product recommendation
 Dr. Scholl's Pressure Point Foam Padding, Amazon UK ASIN B0GWWH4J8G.
@@ -40,4 +41,4 @@ The website displays the required statement: “As an Amazon Associate I earn fr
 - GitHub Pages deployment from `main` / root must be enabled in repository Settings → Pages.
 
 ## Content inventory
-The initial release contains ten original guides under `/guides/`, plus About, Affiliate Disclosure, Privacy and Contact pages. Content should be reviewed and expanded over time; the ten-page threshold is not a guarantee of Amazon approval.
+The initial release contains ten original guides under `/guides/`, plus About, Affiliate Disclosure, Privacy and Contact pages. The homepage, product review and foam-padding usage guide display the founder’s authentic product photograph. Content should be reviewed and expanded over time; the ten-page threshold is not a guarantee of Amazon approval.
