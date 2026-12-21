@@ -6,6 +6,14 @@ A global, evidence-led footwear comfort information project. The site explains s
 - Repository: https://github.com/CicanGeorgeAlin/new-shoes-relief
 - Intended GitHub Pages URL: https://cicangeorgealin.github.io/new-shoes-relief/
 
+## Visual identity
+The website uses a product-inspired Scholl palette consistently across the homepage, guides, footer, controls and favicon:
+- Scholl yellow: `#FFD400` (primary highlight and calls to action)
+- Scholl royal blue: `#064B9B` (primary brand colour)
+- Cyan: `#00A9D6` (supporting accent)
+- Deep navy: `#061D48` (dark backgrounds)
+- White: `#FFFFFF` (clean content surfaces)
+
 ## Primary product recommendation
 Dr. Scholl's Pressure Point Foam Padding, Amazon UK ASIN B0GWWH4J8G.
 Amazon Associates tracking ID supplied by the founder: `cican0a-20`.
