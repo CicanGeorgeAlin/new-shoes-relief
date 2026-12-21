@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cicangeorgealin.github.io/new-shoes-relief/sitemap.xml
