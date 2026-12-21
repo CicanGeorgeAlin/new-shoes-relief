@@ -1,0 +1,32 @@
+name: Build social preview image
+on:
+  push:
+    paths:
+      - "assets/social-preview.png.b64"
+      - ".github/workflows/build-social-preview.yml"
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode social preview
+        run: |
+          python - <<'PY'
+          import base64
+          from pathlib import Path
+          source = Path("assets/social-preview.png.b64").read_text().strip()
+          data = base64.b64decode(source, validate=True)
+          if not data.startswith(b"\\x89PNG\\r\\n\\x1a\\n"):
+              raise SystemExit("Decoded asset is not a PNG")
+          Path("assets/social-preview.png").write_bytes(data)
+          print(f"Created PNG: {len(data)} bytes")
+          PY
+      - name: Commit image asset
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/social-preview.png
+          git commit -m "Build social sharing preview image" || exit 0
+          git push
