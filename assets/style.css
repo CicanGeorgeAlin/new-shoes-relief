@@ -111,3 +111,16 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #11
  .product-gallery-thumbs img{height:125px}
  .product-gallery-main .product-photo{max-height:420px}
 }
+
+/* Interactive shoe-rubbing guide */
+.finder-section{background:#f8fafb}
+.finder-options{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 18px}
+.finder-option{appearance:none;border:1px solid #cbd6dc;background:#fff;color:#152733;border-radius:999px;padding:12px 20px;font:inherit;font-weight:750;cursor:pointer}
+.finder-option[aria-pressed="true"]{background:#102b3a;color:#fff;border-color:#102b3a;box-shadow:0 0 0 3px #20d6d233}
+.finder-option:focus-visible,.finder-result a:focus-visible{outline:3px solid #087d91;outline-offset:3px}
+.finder-result{max-width:760px;background:#fff;border:1px solid #dfe7eb;border-left:4px solid #20bfc0;border-radius:12px;padding:25px;box-shadow:0 12px 30px #102b3a0b}
+.finder-result h3{font-size:1.35rem;line-height:1.2;margin:0 0 10px}
+.finder-result p:not(.eyebrow){color:#53616a}
+.finder-result a{font-weight:800;color:#087d91;text-decoration-thickness:1px;text-underline-offset:3px}
+@media(max-width:640px){.finder-options{display:grid;grid-template-columns:1fr}.finder-option{width:100%}.finder-result{padding:20px}}
+@media(prefers-reduced-motion:reduce){.finder-option,.guide-card,.button{transition:none!important}html{scroll-behavior:auto}}
