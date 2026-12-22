@@ -1,28 +1,29 @@
 # NEW SHOES RELIEF
 
-A global, evidence-led footwear comfort information project. The site explains shoe friction, heel rubbing, fit problems and practical cushioning options, with transparent affiliate recommendations.
+An independent, evidence-led footwear comfort information project focused on shoe friction, heel rubbing, fit problems and practical cushioning options.
 
 ## Live project
 - Repository: https://github.com/CicanGeorgeAlin/new-shoes-relief
-- Intended GitHub Pages URL: https://cicangeorgealin.github.io/new-shoes-relief/
+- GitHub Pages URL: https://cicangeorgealin.github.io/new-shoes-relief/
 
 ## Visual identity
-The website uses a restrained black-and-white luxury editorial design, with graphite typography and clean white space. This is the Prada-inspired visual direction requested by the founder. Scholl yellow, blue and cyan remain visible in authentic product photography rather than being used as competing site-wide brand colours.
+The current design is a restrained black-and-white editorial system: black, white and graphite typography, generous spacing and minimal decoration. The authentic Scholl product photography supplies the product's yellow, blue and cyan colours without making the whole site look like a product advertisement.
 
-## Product photography
-- Four founder-supplied product photographs are stored locally in `assets/` and used in the homepage product gallery, product review and foam-padding usage guide.
-- `assets/1797877374618.jpg`: product packaging, front.
-- `assets/1797877372915.jpg`: foam sheet and peel-away backing close-up.
+## Product photography and social assets
+All founder-supplied photographs are stored locally in `assets/` and referenced with repository-relative paths. Do not replace these with third-party hotlinks.
+- `assets/1797877374618.jpg`: Scholl product packaging, front.
+- `assets/1797877372915.jpg`: foam sheet and peel-away backing.
 - `assets/1797877370900.jpg`: shoe heel interior / application context.
-- `assets/1797877369213.jpg`: packaging back and printed instructions.
-- `assets/new-shoes-relief.jpg` is the 1200 × 630 social-sharing feature image used by Open Graph and Twitter metadata.
-- `assets/facebook-promotion.png` is the separate Facebook promotional creative.
-- Product photographs are served from this repository rather than hotlinked from the manufacturer. Packaging text and instructions must be checked against the genuine pack; decorative or AI-generated marketing images are not authoritative product packaging.
+- `assets/1797877369213.jpg`: rear packaging and printed instructions.
+- `assets/new-shoes-relief.jpg`: 1200 × 630 social-sharing image referenced by Open Graph and Twitter metadata.
+- `assets/facebook-promotion.png`: separate Facebook promotional creative.
+
+The homepage, product review and foam-padding usage guide use local product-photo galleries. When testing the live site, verify the image URLs on the published GitHub Pages domain as well as confirming that the files exist in the repository.
 
 ## Primary product recommendation
 Dr. Scholl's Pressure Point Foam Padding, Amazon UK ASIN B0GWWH4J8G.
 Amazon Associates tracking ID supplied by the founder: `cican0a-20`.
-The site currently links to the Amazon UK product page. International retailer links will be added only after the relevant programme, product availability and tracking are verified.
+The site links to the Amazon UK product page. Do not claim international commission attribution from this UK link alone. Add other marketplaces only after the relevant Associates account, tracking ID, product listing and link are verified.
 
 ## Editorial and safety standards
 - Publish original, useful, people-first content.
@@ -31,18 +32,27 @@ The site currently links to the Amazon UK product page. International retailer l
 - Follow the exact product instructions. Scholl UK says to apply its foam over a first-aid dressing if skin is broken.
 - Encourage people with diabetes, reduced sensation or concerning symptoms to seek professional advice.
 - Do not publish Amazon prices or availability unless obtained through an authorised data method and displayed in compliance with the Associates agreement.
-- Do not guarantee search rankings, traffic or sales.
+- Do not guarantee search rankings, traffic, conversions or sales.
 
 ## Affiliate compliance
-The website displays the required statement: “As an Amazon Associate I earn from qualifying purchases.” Link-level disclosures appear near affiliate recommendations. See `affiliate-disclosure.html`.
+The website displays the statement: “As an Amazon Associate I earn from qualifying purchases.” Link-level disclosures appear near affiliate recommendations. See `affiliate-disclosure.html`.
 
 ## Technical setup
 - Static HTML, CSS and JavaScript.
-- Mobile-responsive layout.
-- Canonical URLs, Open Graph metadata, structured WebSite/Article data.
+- Mobile-responsive layout with a collapsible navigation menu.
+- Canonical URLs, meta descriptions, Open Graph and Twitter sharing metadata.
+- WebSite and Article structured data where appropriate.
 - `robots.txt` and `sitemap.xml`.
 - No analytics or first-party tracking cookies at initial launch.
-- GitHub Pages deployment from `main` / root must be enabled in repository Settings → Pages.
+- GitHub Pages deployment from `main` / repository root must be enabled in Settings → Pages.
 
 ## Content inventory
-The initial release contains ten original guides under `/guides/`, plus About, Affiliate Disclosure, Privacy and Contact pages. The homepage, product review and foam-padding usage guide currently display one manufacturer-hosted image URL; founder-owned product photos are still required for a reliable multi-image gallery. Content should be reviewed and expanded over time; the ten-page threshold is not a guarantee of Amazon approval.
+The initial release contains the homepage, ten original guides under `/guides/`, an independent product review, About, Affiliate Disclosure, Privacy and Contact pages. The sitemap lists the public HTML pages. Continue reviewing source accuracy, originality, internal linking and user usefulness over time; a particular page count is not a guarantee of search ranking or Amazon Associates approval.
+
+## Launch verification checklist
+1. Confirm GitHub Pages is enabled and publishing the latest `main` commit.
+2. Open the homepage and all four local product-photo URLs on the live domain.
+3. Test the social image using the Facebook Sharing Debugger and re-scrape after any metadata change.
+4. Submit `https://cicangeorgealin.github.io/new-shoes-relief/sitemap.xml` in Google Search Console.
+5. Inspect the homepage, product review and priority guides in URL Inspection; request indexing where appropriate.
+6. Recheck affiliate disclosures, retailer destination, mobile layout, accessibility and product instructions before promotion.
