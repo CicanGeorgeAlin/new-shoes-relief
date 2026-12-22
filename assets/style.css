@@ -124,3 +124,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #11
 .finder-result a{font-weight:800;color:#087d91;text-decoration-thickness:1px;text-underline-offset:3px}
 @media(max-width:640px){.finder-options{display:grid;grid-template-columns:1fr}.finder-option{width:100%}.finder-result{padding:20px}}
 @media(prefers-reduced-motion:reduce){.finder-option,.guide-card,.button{transition:none!important}html{scroll-behavior:auto}}
+
+
+/* Practical comparison table */
+.comparison-table{width:100%;border-collapse:collapse;margin:1.25rem 0 1.75rem;font-size:.95rem;line-height:1.55}
+.comparison-table th,.comparison-table td{padding:.85rem .75rem;border:1px solid var(--border,#dedede);text-align:left;vertical-align:top}
+.comparison-table th{font-weight:700;background:var(--surface,#f4f4f4);color:var(--text,#171717)}
+.comparison-table td:first-child{font-weight:600}
+@media(max-width:640px){.comparison-table{font-size:.88rem}.comparison-table th,.comparison-table td{padding:.65rem .5rem}}
